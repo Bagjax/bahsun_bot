@@ -1,0 +1,369 @@
+{
+  "pronouns": {
+    "halus": {
+      "saya": "abdi",
+      "aku": "abdi", 
+      "kami": "simkuring",
+      "kita": "urang sadaya",
+      "anda": "anjeun",
+      "kamu": "anjeun",
+      "kalian": "anjeun sadaya",
+      "mereka": "aranjeunna",
+      "dia": "anjeunna",
+      "beliau": "anjeunna"
+    },
+    "kasar": {
+      "saya": "aing",
+      "aku": "aing",
+      "kami": "urang", 
+      "kita": "urang",
+      "anda": "maneh",
+      "kamu": "maneh",
+      "kalian": "maneh kabeh",
+      "mereka": "maranehna",
+      "dia": "manehna",
+      "beliau": "manehna"
+    }
+  },
+  
+  "verbs": {
+    "halus": {
+      "makan": "tuang",
+      "minum": "nginum",
+      "tidur": "bobo",
+      "datang": "sumping",
+      "pergi": "angkat",
+      "pulang": "wangsul",
+      "duduk": "calik",
+      "berdiri": "ngadeg",
+      "berjalan": "leumpang",
+      "berlari": "ngajalankeun",
+      "bicara": "nyarios",
+      "mengatakan": "ngomongkeun",
+      "bertanya": "naroskeun",
+      "menjawab": "ngawaler",
+      "membantu": "ngabantosan",
+      "mengerjakan": "ngadamelkeun",
+      "membuat": "ngadamel",
+      "membeli": "mésér",
+      "menjual": "ngajual",
+      "membaca": "maca",
+      "menulis": "nyerat",
+      "mendengar": "ngadangu",
+      "melihat": "ningali",
+      "mencari": "milarian",
+      "menemukan": "mendakan",
+      "memberikan": "masihan",
+      "menerima": "nampi",
+      "mengambil": "candak",
+      "meletakkan": "nempatkeun",
+      "membawa": "mawa",
+      "mengirim": "ngirim",
+      "menggunakan": "nganggo",
+      "bekerja": "damel",
+      "belajar": "diajar",
+      "bermain": "ulin",
+      "menunggu": "ngantosan",
+      "mencoba": "nyobian",
+      "bisa": "tiasa",
+      "bantu": "bantosan"
+    },
+    "kasar": {
+      "makan": "dahar",
+      "minum": "nginum",
+      "tidur": "saré",
+      "datang": "datang",
+      "pergi": "indit",
+      "pulang": "balik",
+      "duduk": "diuk",
+      "berdiri": "nangtung",
+      "berjalan": "leumpang",
+      "berlari": "lumpat",
+      "bicara": "ngomong",
+      "mengatakan": "ngomong",
+      "bertanya": "nanya",
+      "menjawab": "ngajawab",
+      "membantu": "ngabantu",
+      "mengerjakan": "ngerjakeun",
+      "membuat": "nyieun",
+      "membeli": "meuli",
+      "menjual": "ngajual",
+      "membaca": "maca",
+      "menulis": "nulis",
+      "mendengar": "ngadenge",
+      "melihat": "nempo",
+      "mencari": "nyari",
+      "menemukan": "manggihan",
+      "memberikan": "mere",
+      "menerima": "narima",
+      "mengambil": "nyokot",
+      "meletakkan": "nempatkeun",
+      "membawa": "mawa",
+      "mengirim": "ngirim",
+      "menggunakan": "make",
+      "bekerja": "gawé",
+      "belajar": "diajar",
+      "bermain": "ulin",
+      "menunggu": "nungguan",
+      "mencoba": "nyoba",
+      "bisa": "bisa",
+      "bantu": "bantu"
+    }
+  },
+
+  "adjectives": {
+    "halus": {
+      "baik": "sae",
+      "bagus": "saé",
+      "jelek": "awon",
+      "besar": "ageung",
+      "kecil": "alit",
+      "panjang": "panjang",
+      "pendek": "pondok",
+      "tinggi": "luhur",
+      "rendah": "handap",
+      "cepat": "gancang",
+      "lambat": "laun",
+      "mudah": "gampil",
+      "sulit": "hese",
+      "senang": "bungah",
+      "sedih": "hanjelu",
+      "marah": "ambek-ambekan",
+      "takut": "sieun",
+      "cantik": "geulis",
+      "tampan": "kasep",
+      "pintar": "pinter",
+      "bodoh": "bodo",
+      "kaya": "beunghar",
+      "miskin": "miskin",
+      "sehat": "damang",
+      "sakit": "gering",
+      "lelah": "capé",
+      "baru": "énggal",
+      "bekas": "tilas",
+      "sedikit": "saeutik"
+    },
+    "kasar": {
+      "baik": "hade",
+      "bagus": "alus",
+      "jelek": "goreng",
+      "besar": "gedé",
+      "kecil": "leutik",
+      "panjang": "panjang",
+      "pendek": "pondok",
+      "tinggi": "luhur",
+      "rendah": "handap", 
+      "cepat": "gancang",
+      "lambat": "laun",
+      "mudah": "gampang",
+      "sulit": "susah",
+      "senang": "seneng",
+      "sedih": "sedih",
+      "marah": "ambek",
+      "takut": "sieun",
+      "cantik": "geulis",
+      "tampan": "kasep",
+      "pintar": "pinter",
+      "bodoh": "bodo",
+      "kaya": "beunghar",
+      "miskin": "miskin",
+      "sehat": "sehat",
+      "sakit": "gering",
+      "lelah": "capé",
+      "baru": "anyar",
+      "bekas": "bekas",
+      "sedikit": "saeutik"
+    }
+  },
+
+  "question_words": {
+    "halus": {
+      "apa": "naon",
+      "siapa": "saha", 
+      "dimana": "di mana",
+      "kapan": "iraha",
+      "mengapa": "naha",
+      "bagaimana": "kumaha",
+      "berapa": "sabaraha"
+    },
+    "kasar": {
+      "apa": "naon",
+      "siapa": "saha",
+      "dimana": "dimana", 
+      "kapan": "iraha",
+      "mengapa": "naha",
+      "bagaimana": "kumaha",
+      "berapa": "sabaraha"
+    }
+  },
+
+  "particles": {
+    "halus": {
+      "sih": "atuh",
+      "kok": "naha",
+      "dong": "atuh",
+      "deh": "wae",
+      "ya": "nya",
+      "kan": "nya"
+    },
+    "kasar": {
+      "sih": "sih",
+      "kok": "naha",
+      "dong": "atuh", 
+      "deh": "wae",
+      "ya": "ya",
+      "kan": "kan"
+    }
+  },
+
+  "greetings": {
+    "halus": {
+      "halo": "wilujeng tepang",
+      "hai": "wilujeng tepang", 
+      "selamat pagi": "wilujeng énjing",
+      "selamat siang": "wilujeng tengah dinten",
+      "selamat sore": "wilujeng sonten",
+      "selamat malam": "wilujeng dalu",
+      "apa kabar": "kumaha damang anjeun",
+      "bagaimana kabar": "kumaha damang anjeun",
+      "terima kasih": "hatur nuhun pisan",
+      "sama-sama": "sami-sami",
+      "maaf": "hapunten",
+      "permisi": "punten"
+    },
+    "kasar": {
+      "halo": "halo",
+      "hai": "hai",
+      "selamat pagi": "énjing", 
+      "selamat siang": "siang",
+      "selamat sore": "soré",
+      "selamat malam": "wengi",
+      "apa kabar": "kumaha kabar maneh",
+      "bagaimana kabar": "kumaha atuh maneh",
+      "terima kasih": "hatur nuhun",
+      "sama-sama": "sami-sami",
+      "maaf": "hampura",
+      "permisi": "permios"
+    }
+  },
+
+  "common_phrases": {
+    "halus": {
+      "bisa bantu": "tiasa ngabantosan anjeun",
+      "bisa bantu saya": "tiasa ngabantosan abdi",
+      "tidak apa-apa": "teu nanaon",
+      "tidak masalah": "teu masalah",
+      "bagaimana ini": "kumaha ieu",
+      "seperti apa": "kumaha wae",
+      "sudah selesai": "parantos réngsé",
+      "belum selesai": "can réngsé",
+      "sangat bagus": "saé pisan",
+      "kurang bagus": "kirang saé",
+      "terlalu mahal": "mahal teuing",
+      "agak murah": "rada mirah",
+      "tolong bantu": "punten, tiasa ngabantosan"
+    },
+    "kasar": {
+      "bisa bantu": "bisa ngabantu",
+      "bisa bantu saya": "bisa ngabantu aing",
+      "tidak apa-apa": "teu nanaon",
+      "tidak masalah": "teu masalah", 
+      "bagaimana ini": "kumaha ieu",
+      "seperti apa": "kawas naon",
+      "sudah selesai": "geus réngsé",
+      "belum selesai": "can réngsé",
+      "sangat bagus": "hade pisan",
+      "kurang bagus": "kurang alus",
+      "terlalu mahal": "mahal teuing",
+      "agak murah": "rada mirah",
+      "tolong bantu": "tolong bantu"
+    }
+  },
+
+  "negations": {
+    "halus": {
+      "tidak": "henteu",
+      "bukan": "sanés", 
+      "belum": "can",
+      "jangan": "ulah",
+      "tidak tahu": "henteu terang"
+    },
+    "kasar": {
+      "tidak": "teu",
+      "bukan": "lain",
+      "belum": "can", 
+      "jangan": "entong",
+      "tidak tahu": "teu nyaho"
+    }
+  },
+
+  "confirmations": {
+    "halus": {
+      "ya": "muhun",
+      "iya": "enya",
+      "betul": "leres", 
+      "benar": "leres",
+      "pasti": "pasti",
+      "tentu": "tangtos",
+      "baik": "muhun, saé"
+    },
+    "kasar": {
+      "ya": "enya",
+      "iya": "iya",
+      "betul": "bener",
+      "benar": "bener", 
+      "pasti": "pasti",
+      "tentu": "tangtu",
+      "baik": "enya"
+    }
+  },
+
+  "context_patterns": {
+    "formal_indicators": [
+      "permisi", "maaf", "terima kasih", "tolong", "bapak", "ibu", "atasan",
+      "kegiatan formal", "rapat", "presentasi", "izin", "surat", "undangan", 
+      "hormat", "mohon", "menghaturkan", "berkenan", "dengan hormat"
+    ],
+    "informal_indicators": [
+      "halo", "hai", "apa kabar", "gimana", "asik", "keren", "santai", "bro",
+      "teman", "nongkrong", "main", "ngobrol", "nongki", "weh", "euy", "mah",
+      "gue", "lo", "kayak gini", "kayak gitu"
+    ]
+  },
+
+  "response_templates": {
+    "halus": {
+      "greeting_response": "Wilujeng tepang! Kumaha damang anjeun?",
+      "help_offer": "Aya naon anu tiasa abdi bantosan?",
+      "thanks_response": "Sami-sami, anjeun teu kedah hatur nuhun",
+      "apology_response": "Hapunten, abdi henteu ngahaja",
+      "agreement": "Muhun, abdi satuju sareng anjeun",
+      "disagreement": "Hapunten, abdi teu satuju",
+      "confirmation": "Leres, sapertos kitu"
+    },
+    "kasar": {
+      "greeting_response": "Halo! Kumaha atuh maneh?", 
+      "help_offer": "Aya nu bisa dibantu?",
+      "thanks_response": "Sami-sami lah",
+      "apology_response": "Ah teu nanaon",
+      "agreement": "Enya, aing satuju",
+      "disagreement": "Ah teu ah",
+      "confirmation": "Bener, kitu"
+    }
+  },
+
+  "sentence_patterns": {
+    "halus": {
+      "question_prefix": "Punten, tiasa naroskeun",
+      "request_prefix": "Upami anjeun kersa",
+      "polite_ending": "upami anjeun henteu repot",
+      "thank_you_ending": "hatur nuhun pisan"
+    },
+    "kasar": {
+      "question_prefix": "Nanya dulu",
+      "request_prefix": "Bisa teu",
+      "casual_ending": "gitu wae",
+      "thank_you_ending": "makasih ya"
+    }
+  }
+}
